@@ -73,5 +73,6 @@ This is a console homebrew application for browsing, downloading, and managing h
 - Preserve compatibility with the package-manager/library interfaces this app consumes and test the exact console target affected.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `fortheusers/hb-appstore`.
 
 Apply section 6 to each fork parent, copied implementation, vendor tree, submodule, patch series, and material dependency actually used here. Identify the real source and exact revision before recording it.
